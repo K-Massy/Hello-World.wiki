@@ -7,5 +7,5 @@ test作成
 
 github登録用sshキーの作成時、参考としたサイト
 
-http://vdeep.net/github
+http://vdeep.net/github<br>
 http://monsat.hatenablog.com/entry/generating-ssh-keys-for-github
